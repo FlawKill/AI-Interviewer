@@ -1,0 +1,53 @@
+{
+  "name": "Ayush Dayal",
+  "createdAt": "2025-10-27T10:46:40.596115Z",
+  "updatedAt": "2025-10-27T10:46:40.596115Z",
+  "id": 1,
+  "job_description": "Notice for a Campus Placement Drive - EazyDiner Pvt. Ltd. 22aitcseplacements@googlegroups.com on behalf of AIT Placement<aitcse.placements@cumail.in> \u200b+1 other\u200b Corporate Resource Centre Mohali Ref. No: CRC/NOP/2025/2020 Dated: 25 October 2025 Notice for a Campus Placement Drive (Copy of this notice should NOT be put on blogs/Facebook/ social media etc.) We are pleased to announce that EazyDiner Pvt. Ltd. will be conducting a campus placement drive for B.E / B.Tech (CS, IT), BCA, MCA students of 2026 Batch, the details are as follows: About the Company: Founded in late 2014. EazyDiner offers table reservation in top 10,000+ restaurants across 200+ Indian cities & Dubai with a guaranteed meal offer. We are backed by leading investors such as Deepak Shahdadpuri of DSG Consumer Partners, Saama Capital, Denlow Investment trust, BeeNext and DMI Sparkle Fund. EazyDiner at its heart is a technology company. We leverage the latest in artificial intelligence and machine learning to build out the eating out culture. \ue10d Name of the Company EazyDiner Pvt. Ltd. Type of Drive Virtual Date of Drive 30th-Oct and 31st-Oct-25 Company Website www.eazydiner.com Stream Required B.E / B.Tech (CS, IT) BCA MCA Eligibility Criteria Minimum CGPA: 7.0 and above Batch 2026 Position Frontend Development Backend Development iOS Development Job Profile Attached Skills Required Knowledge in any of the following areas: \u00b7         iOS Development (Swift / SwiftUI) \u00b7         NestJS / NextJS / ReactJS \u00b7         MySQL \u00b7         PHP / Laravel Job Location Gurgaon office Date of Joining January 2026 (Leaves will be provided for final exams) Pay Package Stipend during 6 months training : Rs 25,000 per month Salary after 6 months of training : CTC 6,00,000 PA +1 LPA ESOP Detailed breakup attached herewith Any Bond or Fee No Placement Process Round 1: Screening Test Round 2: Technical Round 3: Technical Round 4: HR All eligible & unplaced students are informed to register at the link mentioned below. Registration Link: https://forms.gle/iAQxv1kCrgkTfZdk9 Consent Form: https://forms.gle/nphu7djdRZYMsM9t7 Deadline to Register: 26 October 2025 before 12:30 PM Head \u2014 Corporate Resource Centre CC: Copy of the above is forwarded to the following for information and necessary action \u00b7      The Placement Coordinator of Respective Department \u00b7      The Heads of Respective Department \u00b7      The Executive Director / Director of respective Department \u00b7      OSD/PA\u2019s to Registrar - (for Kind Information to Registrar) \u00b7      OSD/PA\u2019s to Campus Director - (for Kind Information to Campus Director) \u00b7      OSD/PA\u2019s to Pro- Vice Chancellor (for Kind Information to Pro Vice Chancellor) \u00b7      OSD/PA\u2019s to Vice-Chancellor (for Kind Information to Vice Chancellor) -- You received this message because you are subscribed to the Google Groups \"22 AITCSE Placements\" group. To unsubscribe from this group and stop receiving emails from it, send an email to 22aitcseplacements+unsubscribe@googlegroups.com. To view this discussion visit https://groups.google.com/d/msgid/22aitcseplacements/CAOxj5NP6Pj%3DFc%2BFfS%2Bn5k%2BCCpq9tYP_LFS5Vaxq-yr-FVnSL%2BA%40mail.gmail.com. For more options, visit https://groups.google.com/d/optout.",
+  "resume_highlights": [
+    {
+      "highlight": "Developed a **Cell Tower Triangulation** web application (Feb\u2013Apr 2025) enabling real-time location tracking using cell tower data, featuring **signal strength monitoring, coverage analysis, and responsive design** (Team: 2; [GitHub](https://github.com/FlawKill/Cell-Tower-Triangulation)).",
+      "category": "Technical Project",
+      "impact": "Innovative solution for location tracking without GPS, leveraging **interactive maps** and **dark/light mode** for UX."
+    },
+    {
+      "highlight": "Built **TaskTrek**, a **MERN-stack (MongoDB, Express.js, React, Node.js)** todo application (Oct 2024\u2013Jan 2025) with **JWT authentication, OTP-based email verification, and auto-login**, ensuring secure user credential management (Team: 3; [GitHub](https://github.com/arpi-raj/to-do-List-app)).",
+      "category": "Full-Stack Development",
+      "impact": "Implemented **end-to-end security** and **scalable backend** for a collaborative project."
+    },
+    {
+      "highlight": "Designed **DeVo**, a **blockchain-based E-Voting system** (Feb\u2013May 2024) using **React.js (frontend) and Solidity (smart contracts)** to enable **decentralized, tamper-proof voting** (Team: 3; [GitHub](https://github.com/FlawKill/devo)).",
+      "category": "Blockchain Innovation",
+      "impact": "Addressed electoral transparency with **immutable ledger technology**, demonstrating expertise in **Ethereum development**."
+    },
+    {
+      "highlight": "Created a **Sign-to-Speech Translator** (Aug\u2013Nov 2023) using **Python, OpenCV, and TensorFlow**, translating sign language gestures to speech in real-time via **camera input**, enhancing accessibility for the hearing impaired (Solo Project).",
+      "category": "AI/ML & Social Impact",
+      "impact": "Bridged communication gaps with **computer vision** and **NLP**, showcasing **full-stack AI integration**."
+    },
+    {
+      "highlight": "Achieved **1st Place in Maths Wizard competition**, demonstrating **analytical problem-solving** and **quantitative aptitude** in extracurricular settings.",
+      "category": "Awards & Recognition",
+      "impact": "Validates **logical reasoning** and **competitive excellence** beyond academic coursework."
+    },
+    {
+      "highlight": "Pursuing **B.Tech. in Computer Science & Engineering** at **Chandigarh University** with a **CGPA of 8.46/10** (2022\u20132026), complemented by **certifications in Blockchain Development (Ethereum) and Cybersecurity**.",
+      "category": "Education & Upskilling",
+      "impact": "Strong **academic foundation** paired with **modern tech stack proficiency** (e.g., MERN, Solidity, TensorFlow)."
+    },
+    {
+      "highlight": "Consistently high academic performance: **93.67% in 12th CBSE (2021)** and **90.20% in 10th CBSE (2019)**, reflecting **discipline and mastery of STEM fundamentals**.",
+      "category": "Academic Excellence",
+      "impact": "Proven **learning agility** and **technical aptitude** from early education."
+    }
+  ],
+  "conversations": [
+    {
+      "Question": "Hi Ayush Dayal, welcome to this AI interview! My name is Natasha and I'll be your interviewer today. Let's get started!\n\nCan you give me a quick overview of your background and experience?",
+      "Candidate Answer": "I'm a tech developer. I have developed various projects which are based on one stack technologies. For example, University Management System is a system which utilizes blockchain technology for managing the logs of the university to make it decentralized and secure.",
+      "Evaluation": 6,
+      "Feedback": "Your response demonstrates strong technical expertise, particularly in blockchain and full-stack development, which aligns well with EazyDiner\u2019s tech-driven focus. Highlighting the **University Management System** project was relevant but lacked depth\u2014mentioning specific outcomes (e.g., efficiency gains, user adoption) would strengthen impact. **Areas to improve**: (1) **Tailor your answer** to the job\u2019s required skills (e.g., ReactJS/NestJS, iOS) by prioritizing projects like **TaskTrek (MERN)** or **Cell Tower Triangulation** over blockchain. (2) **Structure your response** chronologically or thematically for clarity. (3) **Quantify achievements** (e.g., \u2018reduced manual effort by X%\u2019). **Recommendation**: Start with a 10-second elevator pitch (e.g., \u2018Full-stack developer with 3+ projects in React/Node, including a scalable todo app with 500+ users\u2019), then dive into 2-3 **role-relevant** projects with metrics. Practice conciseness\u2014aim for 60-90 seconds."
+    }
+  ],
+  "overall_score": 6.0
+}
